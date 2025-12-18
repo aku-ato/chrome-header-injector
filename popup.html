@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Header Injector</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>🔧 Header Injector</h1>
+      <label class="toggle-switch">
+        <input type="checkbox" id="globalToggle" checked>
+        <span class="slider"></span>
+      </label>
+    </header>
+
+    <div id="headersList"></div>
+
+    <button id="addHeader" class="btn btn-add">
+      <span>+</span> Aggiungi Header
+    </button>
+
+    <div class="actions">
+      <button id="saveBtn" class="btn btn-save">Salva</button>
+      <button id="exportBtn" class="btn btn-secondary">Esporta</button>
+      <button id="importBtn" class="btn btn-secondary">Importa</button>
+      <input type="file" id="importFile" accept=".json" hidden>
+    </div>
+
+    <div id="status" class="status"></div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
